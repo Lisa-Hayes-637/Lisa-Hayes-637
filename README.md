@@ -1,16 +1,35 @@
-## Hi there 👋
+# Sup, I'm Lisa-Hayes-637 🎸
 
-<!--
-**Lisa-Hayes-637/Lisa-Hayes-637** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Self-taught developer who enjoys sci-fi novels and photography
 
-Here are some ideas to get you started:
+> Yo! I'm a software developer. Writes JavaScript & Node.js. Native Thai, conversational Finnish. 💻
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Who am I
+
+- 🌱 Learning Hungarian and Mandarin
+- 💬 Ask me about CLI design
+
+### Off-screen
+
+- Enjoys gardening and violin
+- Collecting hobbies faster than time
+
+### On my radar
+
+- APIs
+- Linux
+- self-hosting
+
+### These days
+
+- 📚 Learning SQL and Java
+- 🧪 Exploring side projects
+- 🔨 Building a tool that scratches my own itch
+
+### Daily drivers
+
+- Kotlin & Android, Perl, C & Linux, Go & Docker, Lua, TypeScript & Next.js, Haskell
+
+---
+
+_The best way to predict the future is to invent it. — Alan Kay_
